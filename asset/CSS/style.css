@@ -1,0 +1,206 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:wght@400;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 16px;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-image: url(../image/Header.png);
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    object-fit: cover;
+    padding: 20px;
+}
+
+
+header h1 {
+    font-family: "luckiest guy", cursive;
+    font-size: 32px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.item {
+    color: white;
+    text-align: left;
+    margin: 20px;
+    padding: 0 20px;
+}
+
+.button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0 20px 30px;
+}
+
+button {
+    font-family: "open sans", sans-serif;
+    width: auto;
+    height: 40px;
+    border: 0;
+    border-radius: 50px;
+    margin: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-01 {
+    text-align: center;
+    width: 100%;
+}
+
+.button-02 {
+    background-color: #23273A;
+    color: white;
+    text-align: center;
+    width: 100%;
+}
+
+.title {
+    font-family: "luckiest guy", cursive;
+    font-size: 32px;
+    font-weight: 400;
+    font-style: normal
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+.text {
+    text-align: left;
+    width: 100%;
+    padding: 30px;
+}
+
+img {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 0 auto;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    padding: 40px 30px;
+}
+
+.section h1 {
+    font-size: 24px;
+}
+
+.block {
+    background: #F6F6F6;
+}
+
+.section-01 {
+    text-align: left;
+}
+
+.image-01 {
+    display: block;
+    width: 50%;
+    max-width: 200px;
+    height: auto;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: #23273A;
+    padding: 20px;
+}
+
+@media screen and (min-width: 720px) {
+
+    header h1 {
+        width: 100%;
+        font-size: 3.5rem;
+    }
+
+    .item {
+        width: 80%;
+        margin: 20px auto;
+        text-align: center;
+
+}
+
+    .button {
+        width: 100%;
+        max-width: 757px;
+        flex-direction: row;
+}
+
+    section {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        max-width: 2000px;
+        margin: 0 auto;
+        padding: 40px 70px;
+}
+
+    .section h1 {
+        font-size: 24px;
+    }
+
+    .image {
+        width: 50%;
+        padding: 30px;
+    }
+
+    .text {
+        width: 40%;
+        padding: 30px;
+}
+
+.text-01 {
+    order: 1;
+}
+
+.image-02 {
+    order: 2;
+    width: 50%;
+    margin: 0;
+}
+.last {
+  display: flex;
+    flex-direction: column;
+    align-items: center;  
+}
+.text-02 {
+    width: 100%;
+    text-align: center;
+}
+
+
+}
